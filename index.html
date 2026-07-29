@@ -26,8 +26,7 @@
 <h2>Home</h2>
 
 <div class="apps">
-
-<div class="app">🤖<br>AJ</div>
+<div class="app" onclick="openAJ()">🤖<br>AJ</div>
 <div class="app">💬<br>Chat</div>
 <div class="app">📞<br>Phone</div>
 <div class="app">🌐<br>Browser</div>
@@ -35,8 +34,22 @@
 <div class="app">🧮<br>Calc</div>
 <div class="app">📁<br>Files</div>
 <div class="app">⚙️<br>Settings</div>
+</div>
 
 </div>
+
+<div id="ajScreen" class="hidden">
+
+<h2>🤖 AJ Assistant</h2>
+
+<div id="chatBox"></div>
+
+<input id="userInput" placeholder="Ask AJ anything...">
+
+<br><br>
+
+<button onclick="sendMessage()">Send</button>
+<button onclick="goHome()">Home</button>
 
 </div>
 
